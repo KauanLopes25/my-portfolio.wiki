@@ -62,7 +62,7 @@ Desenvolver e publicar uma **página de portfólio profissional** responsiva, ho
 
 ---
 
-## 👥 6. Equipe do Projeto
+## 6. Equipe do Projeto
 
 | Função | Responsável | Descrição |
 |--------|--------------|-----------|
