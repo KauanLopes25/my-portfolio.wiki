@@ -112,7 +112,7 @@ Desenvolver e publicar uma **página de portfólio profissional** responsiva, ho
 | Nome | Função | Assinatura | Data |
 |------|--------|-------------|------|
 | Kauan Lopes Pereira | Gerente do Projeto / Desenvolvedor | Kauan Lopes Pereira | ___/___/2025 |
-| Yuri Komuta | Orientador(a) | ___________________ | ___/___/2025 |
+| Yuri Komuta | Orientador(a) |  | ___/___/2025 |
 
 ---
 
